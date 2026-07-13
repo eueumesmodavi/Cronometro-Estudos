@@ -1,7 +1,7 @@
 const visor = document.getElementById('visor');
 const btnIniciar = document.getElementById('btnIniciar');
 const btnParar = document.getElementById('btnParar');
-const inputAssunto = document.getElementById('nomeAssunto'); 
+const inputAssunto = document.getElementById('nomeAssunto');
 
 let tempoSegundos = 0;
 let intervalo;
