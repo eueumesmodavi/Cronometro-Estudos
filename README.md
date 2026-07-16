@@ -3,8 +3,15 @@
 
 Um sistema web *Full-Stack* desenvolvido para gerenciar, cronometrar e registrar ciclos de foco (Sprints) vinculados a diferentes assuntos. O projeto aplica os conceitos de **API RESTful**, comunicação assíncrona com o Front-end e persistência de dados em um banco de dados relacional.
 
-## Tecnologias Utilizadas
 
+## Funcionalidades
+*   **Cadastro de Assuntos:** Criação de novas categorias/assuntos dinamicamente.
+*   **Cronômetro em Tempo Real:** Interface interativa para iniciar e acompanhar o tempo da Sprint atual.
+*   **Vinculação Automática:** O tempo cronometrado é salvo e vinculado diretamente ao assunto selecionado ao finalizar a Sprint.
+*   **Gestão de Dados:** Listagem de assuntos via menu suspenso e exclusão de assuntos diretamente pela interface.
+*   **Design Responsivo:** Interface limpa e amigável construída com Bootstrap 5.
+
+## Tecnologias Utilizadas
 Este projeto foi construído utilizando as seguintes tecnologias:
 
 **Back-end:**
